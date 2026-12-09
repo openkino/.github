@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark-light.svg">
-      <img alt="OpenKino" src="./assets/wordmark-light.svg" height="56">
+      <img alt="OpenKino" src="./assets/wordmark-light.svg" height="54">
     </picture>
   </a>
 </p>
@@ -13,51 +13,115 @@
 </p>
 
 <p align="center">
-  <a href="https://openkino.app">Website</a> ·
-  <a href="https://openkino.app/ai-film-maker/">AI Film Maker</a> ·
-  <a href="https://openkino.app/alternatives/capcut-open-source/">OpenKino vs CapCut</a> ·
-  <a href="mailto:hello@openkino.app">Contact</a>
+  <a href="https://openkino.app">🌐 openkino.app</a> &nbsp;·&nbsp;
+  <a href="https://github.com/openkino/openkino">⭐ Star on GitHub</a> &nbsp;·&nbsp;
+  <a href="https://openkino.app/quickstart/">⚡ Quickstart</a> &nbsp;·&nbsp;
+  <a href="https://openkino.app/download/">⬇️ Download</a> &nbsp;·&nbsp;
+  <a href="https://openkino.app/agent.md">🤖 MCP Guide</a> &nbsp;·&nbsp;
+  <a href="https://openkino.app/zh/">🇨🇳 中文官网</a> &nbsp;·&nbsp;
+  <a href="mailto:hello@openkino.app">✉ hello@openkino.app</a>
 </p>
 
+---
+
+## 🎬 Featured: OpenKino Desktop
+
 <p align="center">
-  <a href="https://openkino.app">
-    <img src="./assets/og-social-card.png" alt="OpenKino — The open-source AI film studio &amp; video editor" width="760">
+  <a href="https://github.com/openkino/openkino">
+    <img src="./assets/openkino-hero.webp" width="100%" alt="OpenKino — The Open-Source AI Film Studio &amp; Video Editor">
   </a>
 </p>
 
----
+<p align="center">
+  <strong><a href="https://github.com/openkino/openkino">OpenKino</a></strong> — an <strong>infinite 2D media canvas</strong>, a <strong>local multi-track timeline editor</strong>, and <strong>native MCP agent collaboration</strong> in one desktop app.<br>
+  Direct multi-shot films with <strong>pi Agent, Claude Code, Codex, Antigravity</strong>, and any MCP client. Runs on <strong>macOS (Apple Silicon &amp; Intel)</strong> and <strong>Windows x64</strong> — BYOK, local-first, zero watermarks.
+</p>
 
-### What is OpenKino?
-
-**OpenKino** combines an infinite 2D media canvas, a multi-track timeline video editor, offline local media tools, model-agnostic BYOK AI generation, and native MCP agent collaboration inside one fast desktop app.
-
-No forced cloud uploads, no watermarks, and no vendor lock-in. Your projects live on disk as portable `.canvas.json` files alongside a local `.assets/` folder.
-
-### Core Capabilities
-
-- **Infinite 2D Canvas & Multi-Track Timeline**: Storyboard, branch takes, lock character/style references, and cut directly on a multi-track timeline with native FFmpeg export.
-- **100% Offline Local Media Tools (Free, Zero Upload)**:
-  - Word-timed speech captions via local Whisper `large-v3-turbo` (`Q5_0`, 574 MB, MIT) with automatic Base fallback.
-  - Local smart scene-cut detection (up to 30 minutes / 64 shots per clip).
-  - Local face-tracking smart reframe (`9:16`, `1:1`, `4:5`).
-  - Local portrait video matting exporting ProRes 4444 alpha (`.mov`) or green-screen MP4.
-  - Local video/audio denoising, frame-accurate trimming, and exact frame capture.
-- **Model-Agnostic BYOK + Optional Cloud Gateway**:
-  - Plug in your own API keys (e.g. `fal.ai` for GPT Image 2, Seedance 2.0, Kling, FLUX) with ordered multi-reference inputs and dependency-ordered group execution.
-  - Explicit native confirmation before every paid submission — zero silent charges, zero auto-resubmission on restart.
-  - Optionally connect to [PopShot Cloud](https://popshot.ai) for unified multi-model credits without managing separate provider accounts.
-- **Human & AI Agent Parity (MCP Native)**:
-  - Every canvas and timeline action runs through validated shared commands, so humans, the built-in Agent, Claude Code, Codex, and external MCP clients can collaborate on the exact same project safely.
-
-### Launch Roadmap
-
-- [x] Brand, architecture, and official site live at [openkino.app](https://openkino.app)
-- [ ] Clean open-source desktop extraction & license audit (`openkino/openkino`)
-- [ ] First public release & macOS Apple Silicon build
-- [ ] Open MCP tool spec, BYOK provider adapters, and community skills
-
-Follow this organization to get notified when the first public repository drops.
+<p align="center">
+  <a href="https://github.com/openkino/openkino"><strong>⭐ Explore &amp; Star OpenKino →</strong></a> &nbsp;·&nbsp;
+  <a href="https://openkino.app/quickstart/">⚡ Quickstart</a> &nbsp;·&nbsp;
+  <a href="https://openkino.app/download/">⬇️ Download</a> &nbsp;·&nbsp;
+  <a href="https://openkino.app/product/">📖 Architecture</a>
+</p>
 
 ---
 
-<sub>OpenKino is an independent open-source project. Optional cloud credits &amp; unified model gateway powered by <a href="https://popshot.ai">PopShot</a>. Questions or security reports: <a href="mailto:hello@openkino.app">hello@openkino.app</a>.</sub>
+## Why OpenKino exists
+
+Modern filmmaking shouldn't be split across closed web generators, watermarked cloud editors, and brittle scripts. **OpenKino** brings storyboarding, multi-version generation, multi-track editing, offline media utilities, and AI agents into one fast local workspace.
+
+Your projects stay on your disk as portable `.canvas.json` files alongside a `.assets/` folder — no forced login, no cloud lock-in, and no silent charges. Built in the open under **Apache-2.0** so filmmakers, studios, and coding-agent builders can inspect, extend, and own their entire pipeline.
+
+## What we ship
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎬 <a href="https://github.com/openkino/openkino">openkino</a>
+
+The **flagship desktop AI film studio** for **macOS** (Apple Silicon &amp; Intel) and **Windows x64**. Lay out scripts, pinned references, multi-version image/video takes, and audio stems on an infinite 2D canvas, then cut and master directly on the built-in multi-track timeline.
+
+Zero watermarks, native FFmpeg export, and portable `.canvas.json` + `.assets/` project folders.
+
+🌐 <a href="https://openkino.app/product/">openkino.app/product</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ✂️ <a href="https://openkino.app/product/">Offline Media Toolkit</a>
+
+**100% local media utilities** built right into OpenKino — free to run with zero cloud uploads.
+
+Word-timed **local Whisper** captions, smart **scene-cut detection**, face-tracking **smart reframe** (`9:16` / `1:1` / `4:5`), **portrait video matting** (ProRes 4444 alpha or green-screen MP4), audio/video denoising, and beat detection.
+
+📖 <a href="https://openkino.app/faq/">Offline &amp; privacy FAQ</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 <a href="https://openkino.app/agent.md">Built-in Agent &amp; Native MCP</a>
+
+**Human &amp; AI agent parity** over one validated shared command layer. Start immediately with the built-in open-source **pi Agent**, or connect **Claude Code, Codex, Antigravity**, and any external MCP client over authenticated loopback MCP.
+
+Backed by open filmmaking &amp; editing workflow skills (`skills/openkino-*`) for directing, editing, motion graphics, and review.
+
+⚡ <a href="https://openkino.app/agent.md">Read the MCP guide</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔑 <a href="https://openkino.app/faq/">Model-Agnostic BYOK</a>
+
+**Bring your own keys** with direct provider adapters for **fal.ai**, **xAI**, **BytePlus**, OpenAI/Anthropic-compatible LLMs, and local CLI tools — stored in your OS secure keychain, never inside project JSON.
+
+Every paid submission requires explicit native confirmation: zero silent charges, zero auto-resubmission on restart.
+
+⬇️ <a href="https://openkino.app/download/">Download or build from source</a>
+
+</td>
+</tr>
+</table>
+
+## Principles
+
+- **Bring your own agent.** Built-in open-source `pi Agent` out of the box, plus loopback MCP for Claude Code, Codex, Antigravity, and any MCP client.
+- **Bring your own keys.** Direct BYOK provider adapters stored in your OS keychain — explicit native confirmation before every paid run.
+- **Local-first & portable.** Every project lives on disk as `.canvas.json` + `.assets/`. Zero watermarks, zero forced cloud uploads, zero vendor lock-in.
+- **Open by default.** Licensed under Apache-2.0 across macOS and Windows, with transparent source builds you can inspect and adapt.
+- **Human & agent parity.** Every canvas and timeline action runs through the same validated command layer so humans and AI agents co-direct safely.
+
+## Get involved
+
+- **Star <a href="https://github.com/openkino/openkino">openkino/openkino</a>** — the fastest way to follow releases and support the project.
+- **Add a workflow skill** — contribute a directing, editing, or motion-graphics `SKILL.md` under `skills/`.
+- **Add a BYOK provider adapter** — wire up new image, video, audio, or local CLI generation backends.
+- **Test &amp; build locally** — try OpenKino on macOS (Apple Silicon / Intel) or Windows x64 and share feedback.
+
+Issues, PRs, and Discussions are welcome across our public repositories.
+
+---
+
+<p align="center"><sub>OpenKino — <i>Bring ideas into frame. Make something seen.</i><br>Apache-2.0 &nbsp;·&nbsp; <a href="https://openkino.app">openkino.app</a> &nbsp;·&nbsp; <a href="mailto:hello@openkino.app">hello@openkino.app</a></sub></p>

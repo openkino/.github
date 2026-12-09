@@ -1,2 +1,17 @@
 .DS_Store
 Thumbs.db
+
+# Agent working directories & generated internal docs
+.agents/
+.claude/
+.codex/
+.gemini/
+.cursor/
+AGENTS.md
+CLAUDE.md
+NIGHT.md
+report.md
+scratch/
+*AUDIT*.md
+*BLUEPRINT*.md
+*PLAN*.md

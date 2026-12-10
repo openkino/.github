@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong>The open-source AI film studio &amp; local-first desktop video editor.</strong>
+  <strong>The open-source AI video studio &amp; local-first desktop editor.</strong>
 </p>
 
 <p align="center">
@@ -28,13 +28,13 @@
 
 <p align="center">
   <a href="https://github.com/openkino/openkino">
-    <img src="./assets/openkino-hero.webp" width="100%" alt="OpenKino — The Open-Source AI Film Studio &amp; Video Editor">
+    <img src="./assets/openkino-hero.webp" width="100%" alt="OpenKino — The Open-Source AI Video Studio &amp; Local-First Editor">
   </a>
 </p>
 
 <p align="center">
   <strong><a href="https://github.com/openkino/openkino">OpenKino</a></strong> — an <strong>infinite 2D media canvas</strong>, a <strong>local multi-track timeline editor</strong>, and <strong>native MCP agent collaboration</strong> in one desktop app.<br>
-  Direct multi-shot films with <strong>pi Agent, Claude Code, Codex, Antigravity</strong>, and any MCP client. Runs on <strong>macOS (Apple Silicon &amp; Intel)</strong> and <strong>Windows x64</strong> — BYOK, local-first, zero watermarks.
+  Direct short films, commercials, and multi-shot videos with <strong>pi Agent, Claude Code, Codex, Antigravity</strong>, and any MCP client. Runs on <strong>macOS (Apple Silicon &amp; Intel)</strong> and <strong>Windows x64</strong> — BYOK, local-first, zero watermarks.
 </p>
 
 <p align="center">
@@ -48,9 +48,9 @@
 
 ## Why OpenKino exists
 
-Modern filmmaking shouldn't be split across closed web generators, watermarked cloud editors, and brittle scripts. **OpenKino** brings storyboarding, multi-version generation, multi-track editing, offline media utilities, and AI agents into one fast local workspace.
+Modern video creation shouldn't be split across closed web generators, watermarked cloud editors, and brittle scripts. **OpenKino** brings storyboarding, multi-version generation, multi-track editing, offline media utilities, and AI agents into one fast local workspace.
 
-Your projects stay on your disk as portable `.canvas.json` files alongside a `.assets/` folder — no forced login, no cloud lock-in, and no silent charges. Built in the open under **Apache-2.0** so filmmakers, studios, and coding-agent builders can inspect, extend, and own their entire pipeline.
+Your projects stay on your disk as portable `.canvas.json` files alongside a `.assets/` folder — no forced login, no cloud lock-in, and no silent charges. Built in the open under **Apache-2.0** so creators, filmmakers, studios, and coding-agent builders can inspect, extend, and own their entire pipeline.
 
 ## What we ship
 
@@ -60,7 +60,7 @@ Your projects stay on your disk as portable `.canvas.json` files alongside a `.a
 
 ### 🎬 <a href="https://github.com/openkino/openkino">openkino</a>
 
-The **flagship desktop AI film studio** for **macOS** (Apple Silicon &amp; Intel) and **Windows x64**. Lay out scripts, pinned references, multi-version image/video takes, and audio stems on an infinite 2D canvas, then cut and master directly on the built-in multi-track timeline.
+The **flagship desktop AI video studio** for **macOS** (Apple Silicon &amp; Intel) and **Windows x64**. Lay out scripts, pinned references, multi-version image/video takes, and audio stems on an infinite 2D canvas, then cut and master directly on the built-in multi-track timeline.
 
 Zero watermarks, native FFmpeg export, and portable `.canvas.json` + `.assets/` project folders.
 
@@ -86,7 +86,7 @@ Word-timed **local Whisper** captions, smart **scene-cut detection**, face-track
 
 **Human &amp; AI agent parity** over one validated shared command layer. Start immediately with the built-in open-source **pi Agent**, or connect **Claude Code, Codex, Antigravity**, and any external MCP client over authenticated loopback MCP.
 
-Backed by open filmmaking &amp; editing workflow skills (`skills/openkino-*`) for directing, editing, motion graphics, and review.
+Backed by open directing &amp; editing workflow skills (`skills/openkino-*`) for storyboarding, directing, editing, motion graphics, and review.
 
 ⚡ <a href="https://openkino.app/agent.md">Read the MCP guide</a>
 
